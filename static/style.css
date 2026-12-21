@@ -1,0 +1,9 @@
+body { background: #f5f7fb; }
+.sql-box {
+  background: #1e1e2e;
+  color: #a6e3a1;
+  padding: 1rem;
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
+.example-btn { margin: 2px; }
