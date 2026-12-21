@@ -1,5 +1,7 @@
 # AI SQL Assistant
 
+**Live demo:** https://ai-sql-assistant-yg3g.onrender.com
+
 A Flask web app that turns plain-English questions into SQL using the Google Gemini API,
 validates the SQL for safety, runs it on a read-only SQLite database and shows the results.
 
