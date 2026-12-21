@@ -43,3 +43,7 @@ tests/test_validators.py
 
 ## Future improvements
 Query history, CSV export, charts, authentication, PostgreSQL support.
+
+
+## Acknowledgement
+Inspired by [Naveen21naidu/AI-SQL-Assistant](https://github.com/Naveen21naidu/AI-SQL-Assistant). This version was rebuilt independently to learn Flask and the Gemini API.

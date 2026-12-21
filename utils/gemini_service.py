@@ -24,7 +24,7 @@ def _client():
     return _client_instance
 
 def _model():
-    return os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+        return os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 
 def _ask(prompt: str) -> str:
